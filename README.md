@@ -6,6 +6,8 @@
 
 **Laravel-first dependency health and upgrade-risk analyzer for Composer projects.**
 
+Website: https://satheez.dev/projects/laravel-package-doctor/
+
 [![Tests](https://github.com/satheez/laravel-package-doctor/actions/workflows/tests.yml/badge.svg)](https://github.com/satheez/laravel-package-doctor/actions/workflows/tests.yml)
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/satheez/laravel-package-doctor.svg)](https://packagist.org/packages/satheez/laravel-package-doctor)
 [![Total Downloads](https://img.shields.io/packagist/dt/satheez/laravel-package-doctor.svg)](https://packagist.org/packages/satheez/laravel-package-doctor)
