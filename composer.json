@@ -2,6 +2,7 @@
     "name": "satheez/laravel-package-doctor",
     "description": "Audit a Laravel project's Composer dependencies for upgrade safety, security, and Laravel compatibility.",
     "type": "library",
+    "homepage": "https://satheez.dev/projects/laravel-package-doctor/",
     "license": "MIT",
     "keywords": [
         "laravel",
