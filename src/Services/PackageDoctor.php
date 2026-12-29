@@ -175,7 +175,6 @@ final class PackageDoctor
             $result = $this->analyzePackage(
                 package: $package,
                 project: $project,
-                jsonData: $jsonData,
                 outdated: $outdated,
                 audit: $audit,
                 licenses: $licenses,
@@ -288,7 +287,6 @@ final class PackageDoctor
     }
 
     /**
-     * @param  array{require: array<string, string>, 'require-dev': array<string, string>, php_constraint: string|null, laravel_constraint: string|null}  $jsonData
      * @param  array<string, array{current: string, latest: string, latest-status: string}>  $outdated
      * @param  array<string, array{advisories: list<array<string,mixed>>, abandoned: bool, replacement: string|null}>  $audit
      * @param  array<string, string|null>  $licenses
@@ -296,7 +294,6 @@ final class PackageDoctor
     private function analyzePackage(
         InstalledPackage $package,
         ProjectInfo $project,
-        array $jsonData,
         array $outdated,
         array $audit,
         array $licenses,
